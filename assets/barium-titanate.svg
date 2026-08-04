@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 920" role="img" aria-labelledby="title desc">
+  <title id="title">Barium titanate formula card</title>
+  <desc id="desc">Abstract product card for BaTiO3 powder.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9f7fc"/>
+      <stop offset="0.45" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#edf3ef"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#28a7e1"/>
+      <stop offset="1" stop-color="#f3c35f"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="920" rx="42" fill="url(#bg)"/>
+  <g fill="none" stroke="#d9e7ef" stroke-width="2">
+    <path d="M130 238h660M130 460h660M130 682h660M238 130v660M460 130v660M682 130v660"/>
+  </g>
+  <circle cx="460" cy="460" r="250" fill="#ffffff" stroke="#cfe1ea" stroke-width="2"/>
+  <circle cx="460" cy="460" r="190" fill="none" stroke="url(#ring)" stroke-width="14" opacity="0.85"/>
+  <g fill="#28a7e1" opacity="0.18">
+    <circle cx="315" cy="300" r="34"/>
+    <circle cx="620" cy="336" r="24"/>
+    <circle cx="330" cy="610" r="26"/>
+    <circle cx="616" cy="612" r="38"/>
+  </g>
+  <g fill="#102734">
+    <text x="460" y="450" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="122" font-weight="800">BaTiO</text>
+    <text x="679" y="478" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="60" font-weight="800">3</text>
+    <text x="460" y="535" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="4">BARIUM TITANATE</text>
+  </g>
+</svg>
